@@ -1,0 +1,1 @@
+export { NewsMobile } from "./NewsMobile";

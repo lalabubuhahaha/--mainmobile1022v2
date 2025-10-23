@@ -1,0 +1,398 @@
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --basicpinkcore: rgba(247, 190, 170, 1);
+  --black-1000: rgba(0, 0, 0, 1);
+  --black-200: rgba(246, 246, 246, 1);
+  --black-500: rgba(204, 204, 204, 1);
+  --black-800: rgba(75, 75, 75, 1);
+  --black-white: rgba(255, 255, 255, 1);
+  --blue-core900: rgba(48, 109, 184, 1);
+  --bold-h5-font-family: "SF Pro Display", Helvetica;
+  --bold-h5-font-size: 24px;
+  --bold-h5-font-style: normal;
+  --bold-h5-font-weight: 700;
+  --bold-h5-letter-spacing: 0px;
+  --bold-h5-line-height: 140%;
+  --bold-text-lg-font-family: "SF Pro Text", Helvetica;
+  --bold-text-lg-font-size: 18px;
+  --bold-text-lg-font-style: normal;
+  --bold-text-lg-font-weight: 700;
+  --bold-text-lg-letter-spacing: 0px;
+  --bold-text-lg-line-height: 160%;
+  --button: 0px 0px 8px 0px rgba(0, 0, 0, 0.08);
+  --danger-600: rgba(217, 45, 32, 1);
+  --danger-800: rgba(212, 15, 20, 1);
+  --en-body-1-font-family: "outfit", Helvetica;
+  --en-body-1-font-size: 18px;
+  --en-body-1-font-style: normal;
+  --en-body-1-font-weight: 500;
+  --en-body-1-letter-spacing: 0px;
+  --en-body-1-line-height: 150%;
+  --en-body-2-font-family: "outfit", Helvetica;
+  --en-body-2-font-size: 16px;
+  --en-body-2-font-style: normal;
+  --en-body-2-font-weight: 500;
+  --en-body-2-letter-spacing: 0px;
+  --en-body-2-line-height: 150%;
+  --en-body-3-font-family: "outfit", Helvetica;
+  --en-body-3-font-size: 14px;
+  --en-body-3-font-style: normal;
+  --en-body-3-font-weight: 700;
+  --en-body-3-letter-spacing: 0px;
+  --en-body-3-line-height: 150%;
+  --en-caption-font-family: "outfit", Helvetica;
+  --en-caption-font-size: 12px;
+  --en-caption-font-style: normal;
+  --en-caption-font-weight: 400;
+  --en-caption-letter-spacing: 0px;
+  --en-caption-line-height: 150%;
+  --en-heading-1-font-family: "outfit", Helvetica;
+  --en-heading-1-font-size: 40px;
+  --en-heading-1-font-style: normal;
+  --en-heading-1-font-weight: 700;
+  --en-heading-1-letter-spacing: 0px;
+  --en-heading-1-line-height: 120.00000762939453%;
+  --en-heading-2-font-family: "outfit", Helvetica;
+  --en-heading-2-font-size: 32px;
+  --en-heading-2-font-style: normal;
+  --en-heading-2-font-weight: 700;
+  --en-heading-2-letter-spacing: 0px;
+  --en-heading-2-line-height: 120.00000762939453%;
+  --en-heading-3-font-family: "outfit", Helvetica;
+  --en-heading-3-font-size: 28px;
+  --en-heading-3-font-style: normal;
+  --en-heading-3-font-weight: 700;
+  --en-heading-3-letter-spacing: 0px;
+  --en-heading-3-line-height: 120.00000762939453%;
+  --en-heading-4-font-family: "outfit", Helvetica;
+  --en-heading-4-font-size: 24px;
+  --en-heading-4-font-style: normal;
+  --en-heading-4-font-weight: 700;
+  --en-heading-4-letter-spacing: 0px;
+  --en-heading-4-line-height: 150%;
+  --en-heading-5-font-family: "outfit", Helvetica;
+  --en-heading-5-font-size: 20px;
+  --en-heading-5-font-style: normal;
+  --en-heading-5-font-weight: 700;
+  --en-heading-5-letter-spacing: 0px;
+  --en-heading-5-line-height: 120.00000762939453%;
+  --en-heading-6-font-family: "Poppins", Helvetica;
+  --en-heading-6-font-size: 18px;
+  --en-heading-6-font-style: normal;
+  --en-heading-6-font-weight: 600;
+  --en-heading-6-letter-spacing: 0px;
+  --en-heading-6-line-height: 120.00000762939453%;
+  --en-heading-8-font-family: "Poppins", Helvetica;
+  --en-heading-8-font-size: 14px;
+  --en-heading-8-font-style: normal;
+  --en-heading-8-font-weight: 600;
+  --en-heading-8-letter-spacing: 0px;
+  --en-heading-8-line-height: 120.00000762939453%;
+  --grey-300: rgba(208, 213, 221, 1);
+  --grey400-text-tertiary: rgba(152, 152, 152, 1);
+  --greywhite: rgba(255, 255, 255, 1);
+  --heading-h3-28px-b-font-family: "Gantari", Helvetica;
+  --heading-h3-28px-b-font-size: 28px;
+  --heading-h3-28px-b-font-style: normal;
+  --heading-h3-28px-b-font-weight: 700;
+  --heading-h3-28px-b-letter-spacing: 0px;
+  --heading-h3-28px-b-line-height: 35px;
+  --large: 0px 4px 20px -4px rgba(0, 0, 0, 0.11), 0px 20px 24px -4px
+    rgba(0, 0, 0, 0.04);
+  --light-black-background: rgba(255, 255, 255, 1);
+  --neutral-700: rgba(31, 31, 31, 1);
+  --neutral-white: rgba(255, 255, 255, 1);
+  --orange-core-1000: rgba(234, 136, 80, 1);
+  --orange-vibrant1000: rgba(237, 119, 56, 1);
+  --orange-vibrant200: rgba(252, 236, 187, 1);
+  --primary-800: rgba(0, 43, 161, 1);
+  --secondary-50: rgba(247, 239, 236, 1);
+  --shadow-LG: 0px 6px 24px 0px rgba(0, 0, 0, 0.1);
+  --success-50: rgba(237, 243, 235, 1);
+  --success-700: rgba(98, 131, 66, 1);
+  --text-small-font-family: "Inter", Helvetica;
+  --text-small-font-size: 18px;
+  --text-small-font-style: normal;
+  --text-small-font-weight: 500;
+  --text-small-letter-spacing: -0.72px;
+  --text-small-line-height: 28px;
+  --title-body-title-16px-b-font-family: "Gantari", Helvetica;
+  --title-body-title-16px-b-font-size: 16px;
+  --title-body-title-16px-b-font-style: normal;
+  --title-body-title-16px-b-font-weight: 700;
+  --title-body-title-16px-b-letter-spacing: 0px;
+  --title-body-title-16px-b-line-height: 22px;
+  --TW-body-1-font-family: "Noto Sans TC", Helvetica;
+  --TW-body-1-font-size: 18px;
+  --TW-body-1-font-style: normal;
+  --TW-body-1-font-weight: 400;
+  --TW-body-1-letter-spacing: 0px;
+  --TW-body-1-line-height: 150%;
+  --TW-body-2-font-family: "Noto Sans TC", Helvetica;
+  --TW-body-2-font-size: 16px;
+  --TW-body-2-font-style: normal;
+  --TW-body-2-font-weight: 400;
+  --TW-body-2-letter-spacing: 0px;
+  --TW-body-2-line-height: 150%;
+  --TW-body-3-font-family: "Noto Sans TC", Helvetica;
+  --TW-body-3-font-size: 14px;
+  --TW-body-3-font-style: normal;
+  --TW-body-3-font-weight: 400;
+  --TW-body-3-letter-spacing: 0px;
+  --TW-body-3-line-height: 150%;
+  --TW-caption-font-family: "Noto Sans TC", Helvetica;
+  --TW-caption-font-size: 12px;
+  --TW-caption-font-style: normal;
+  --TW-caption-font-weight: 400;
+  --TW-caption-letter-spacing: 0px;
+  --TW-caption-line-height: 150%;
+  --TW-heading-1-font-family: "Noto Sans TC", Helvetica;
+  --TW-heading-1-font-size: 40px;
+  --TW-heading-1-font-style: normal;
+  --TW-heading-1-font-weight: 700;
+  --TW-heading-1-letter-spacing: 2px;
+  --TW-heading-1-line-height: 120.00000762939453%;
+  --TW-heading-2-font-family: "Noto Sans TC", Helvetica;
+  --TW-heading-2-font-size: 32px;
+  --TW-heading-2-font-style: normal;
+  --TW-heading-2-font-weight: 700;
+  --TW-heading-2-letter-spacing: 1.6px;
+  --TW-heading-2-line-height: 120.00000762939453%;
+  --TW-heading-3-font-family: "Noto Sans TC", Helvetica;
+  --TW-heading-3-font-size: 28px;
+  --TW-heading-3-font-style: normal;
+  --TW-heading-3-font-weight: 700;
+  --TW-heading-3-letter-spacing: 0px;
+  --TW-heading-3-line-height: 120.00000762939453%;
+  --TW-heading-4-font-family: "Noto Sans TC", Helvetica;
+  --TW-heading-4-font-size: 24px;
+  --TW-heading-4-font-style: normal;
+  --TW-heading-4-font-weight: 700;
+  --TW-heading-4-letter-spacing: 0px;
+  --TW-heading-4-line-height: 150%;
+  --TW-heading-5-font-family: "Noto Sans TC", Helvetica;
+  --TW-heading-5-font-size: 20px;
+  --TW-heading-5-font-style: normal;
+  --TW-heading-5-font-weight: 700;
+  --TW-heading-5-letter-spacing: 1px;
+  --TW-heading-5-line-height: 120.00000762939453%;
+  --TW-heading-6-font-family: "Noto Sans TC", Helvetica;
+  --TW-heading-6-font-size: 18px;
+  --TW-heading-6-font-style: normal;
+  --TW-heading-6-font-weight: 600;
+  --TW-heading-6-letter-spacing: 0px;
+  --TW-heading-6-line-height: 150%;
+  --warning-600: rgba(220, 104, 3, 1);
+  --xlarge: 0px 24px 48px -12px rgba(0, 0, 0, 0.15);
+}
+
+:root {
+  --animate-spin: spin 1s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-fade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) infinite linear;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 8s infinite;
+}
+
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.3s ease-out;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes slide-in-right {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes image-glow {
+  0% {
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+  }
+
+  10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.99);
+  }
+
+  to {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% - var(--shimmer-width)) 0;
+  }
+
+  30%,
+  60% {
+    background-position: calc(100% + var(--shimmer-width)) 0;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: transparent;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+
+    --accent: 216 34% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 215 20.2% 65.1%;
+
+    --border: 216 34% 17%;
+    --input: 216 34% 17%;
+
+    --card: transparent;
+    --card-foreground: 213 31% 91%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 1.2%;
+
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 216 34% 17%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}

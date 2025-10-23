@@ -1,0 +1,1 @@
+export { ResponsiveMain } from "./ResponsiveMain";

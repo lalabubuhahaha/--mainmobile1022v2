@@ -1,0 +1,1 @@
+export { NewsDesktop } from "./NewsDesktop";

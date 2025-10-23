@@ -1,0 +1,1 @@
+export { ResponsiveNews } from "./ResponsiveNews";
